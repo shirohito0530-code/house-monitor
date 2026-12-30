@@ -1,125 +1,125 @@
 {
-  "updatedAt": "2026-12-29T03:56:30.640558+00:00",
-  "totalDiscovered": 2436,
-  "totalMarketHouses": 923,
+  "updatedAt": "2026-12-30T02:01:43.807556+00:00",
+  "totalDiscovered": 2449,
+  "totalMarketHouses": 931,
   "statusCounts": {
-    "active": 550,
-    "observed_ended": 1795,
-    "possibly_ended": 91
+    "active": 559,
+    "observed_ended": 1798,
+    "possibly_ended": 92
   },
-  "detailFetchedInRun": 485,
-  "detailCandidates": 526,
+  "detailFetchedInRun": 160,
+  "detailCandidates": 179,
   "duplicateEnrichmentPriorityCount": 0,
   "duplicateEnrichmentAttemptLimit": 5,
   "detailFetchLimit": 500,
-  "detailAttemptsInRun": 500,
-  "detailFailuresInRun": 15,
-  "detailFetchPartial": true,
+  "detailAttemptsInRun": 179,
+  "detailFailuresInRun": 19,
+  "detailFetchPartial": false,
   "searchTargetsHealthy": 6,
   "searchTargetsFailedOrIncomplete": 0,
-  "possiblyEndedCount": 91,
-  "observedEndedCount": 1795,
+  "possiblyEndedCount": 92,
+  "observedEndedCount": 1798,
   "confirmedEndedCount": 0,
-  "activeCount": 550,
-  "duplicateCandidateCount": 1010,
-  "marketCriteriaMatchedCount": 109,
-  "marketCriteriaPendingCount": 1417,
-  "marketCriteriaExcludedCount": 910,
-  "marketAreaPendingCount": 2061,
+  "activeCount": 559,
+  "duplicateCandidateCount": 1018,
+  "marketCriteriaMatchedCount": 83,
+  "marketCriteriaPendingCount": 1486,
+  "marketCriteriaExcludedCount": 880,
+  "marketAreaPendingCount": 2074,
   "criteriaExcludedByField": {
-    "builtAgeMatched": 104,
+    "builtAgeMatched": 39,
+    "landAreaMatched": 363,
     "buildingAreaMatched": 100,
     "walkMatched": 527,
-    "landAreaMatched": 361,
     "priceMatched": 5
   },
   "criteriaPendingByField": {
-    "builtAgeMatched": 710,
-    "walkMatched": 1676,
+    "builtAgeMatched": 857,
+    "walkMatched": 1689,
+    "priceMatched": 5,
     "landAreaMatched": 166,
-    "buildingAreaMatched": 166,
-    "priceMatched": 2
+    "buildingAreaMatched": 166
   },
   "marketDbEmptyWarning": false,
   "fieldCoverage": {
     "houses": {
-      "total": 923,
+      "total": 931,
       "fields": {
         "layout": {
-          "count": 878,
-          "ratio": 0.9512
+          "count": 887,
+          "ratio": 0.9527
         },
         "landAreaM2": {
-          "count": 869,
-          "ratio": 0.9415
+          "count": 878,
+          "ratio": 0.9431
         },
         "buildingAreaM2": {
-          "count": 869,
-          "ratio": 0.9415
+          "count": 878,
+          "ratio": 0.9431
         },
         "buildingFootprintAreaM2": {
           "count": 0,
           "ratio": 0.0
         },
         "address": {
-          "count": 919,
+          "count": 927,
           "ratio": 0.9957
         },
         "targetStationWalkMinutes": {
-          "count": 106,
-          "ratio": 0.1148
+          "count": 111,
+          "ratio": 0.1192
         },
         "constructionMonth": {
-          "count": 866,
-          "ratio": 0.9382
+          "count": 874,
+          "ratio": 0.9388
         },
         "constructionYear": {
-          "count": 875,
-          "ratio": 0.948
+          "count": 883,
+          "ratio": 0.9484
         },
         "propertyType": {
-          "count": 923,
+          "count": 931,
           "ratio": 1.0
         }
       }
     },
     "discovered": {
-      "total": 2436,
+      "total": 2449,
       "fields": {
         "layout": {
-          "count": 2281,
-          "ratio": 0.9364
+          "count": 2294,
+          "ratio": 0.9367
         },
         "landAreaM2": {
-          "count": 2270,
-          "ratio": 0.9319
+          "count": 2283,
+          "ratio": 0.9322
         },
         "buildingAreaM2": {
-          "count": 2270,
-          "ratio": 0.9319
+          "count": 2283,
+          "ratio": 0.9322
         },
         "buildingFootprintAreaM2": {
           "count": 0,
           "ratio": 0.0
         },
         "address": {
-          "count": 2432,
+          "count": 2445,
           "ratio": 0.9984
         },
         "targetStationWalkMinutes": {
           "count": 761,
-          "ratio": 0.3124
+          "ratio": 0.3107
         },
         "constructionMonth": {
-          "count": 2264,
+          "count": 2276,
           "ratio": 0.9294
         },
         "constructionYear": {
-          "count": 2277,
+          "count": 2289,
           "ratio": 0.9347
         },
         "propertyType": {
-          "count": 2436,
+          "count": 2449,
           "ratio": 1.0
         }
       }
@@ -152,7 +152,7 @@
       "stationWalkMinutes": 0,
       "walkMinutes": 0
     },
-    "discoveryFieldCount": 2436,
+    "discoveryFieldCount": 2449,
     "detailFieldsPersisted": [
       "landAreaM2",
       "buildingAreaM2",
@@ -168,14 +168,14 @@
     ]
   },
   "parserVersion": "2026-10-26-v47-detail-persistence-alias-repair",
-  "recentlyEndedCount": 991,
-  "relistedCount": 1320,
+  "recentlyEndedCount": 1006,
+  "relistedCount": 1335,
   "priceDownEndedCount": 0,
   "marketPipelineVersion": "2026-10-26-v3-transaction-window-scope-fix",
   "areaDecisionCounts": {
     "accepted": 195,
-    "review": 806,
-    "rejected": 1435
+    "review": 813,
+    "rejected": 1441
   },
   "quarantineRetentionDays": 90,
   "quarantinePrunedThisRun": {
@@ -192,7 +192,7 @@
     "autoMergePolicy": "detailed_address_and_matching_land_building; preserve_listing_ids_and_urls"
   },
   "marketAnalysis": {
-    "updatedAt": "2026-12-29T03:56:30.640558+00:00",
+    "updatedAt": "2026-12-30T02:01:43.807556+00:00",
     "source": "SUUMO observations + MLIT XIT001 transactions when available",
     "periods": [
       "3m",
@@ -203,17 +203,17 @@
         "3m": {
           "periodDays": 90,
           "area": "柏の葉キャンパス",
-          "activeCanonicalListingCount": 47,
-          "observationCount": 572,
+          "activeCanonicalListingCount": 50,
+          "observationCount": 575,
           "propertiesWithRepeatedPriceObservation": 59,
-          "observationSpanDays": 33,
-          "periodCoveragePct": 36.7,
-          "medianAskingPriceYen": 52395000.0,
+          "observationSpanDays": 32,
+          "periodCoveragePct": 35.6,
+          "medianAskingPriceYen": 49900000.0,
           "medianPriceAtWindowStartYen": 47900000.0,
-          "medianPriceAtWindowEndYen": 47900000.0,
+          "medianPriceAtWindowEndYen": 47800000.0,
           "medianObservedPriceChangePct": 0.0,
-          "priceReductionPropertyCount": 6,
-          "medianRecordedReductionPct": 4.56,
+          "priceReductionPropertyCount": 7,
+          "medianRecordedReductionPct": 4.57,
           "transactionCountAvailable": 0,
           "medianTransactionPriceYen": null,
           "medianLandPricePerM2Yen": null,
@@ -223,23 +223,23 @@
         "12m": {
           "periodDays": 365,
           "area": "柏の葉キャンパス",
-          "activeCanonicalListingCount": 47,
-          "observationCount": 572,
+          "activeCanonicalListingCount": 50,
+          "observationCount": 575,
           "propertiesWithRepeatedPriceObservation": 59,
-          "observationSpanDays": 33,
-          "periodCoveragePct": 9.0,
-          "medianAskingPriceYen": 52395000.0,
+          "observationSpanDays": 32,
+          "periodCoveragePct": 8.8,
+          "medianAskingPriceYen": 49900000.0,
           "medianPriceAtWindowStartYen": 47900000.0,
-          "medianPriceAtWindowEndYen": 47900000.0,
+          "medianPriceAtWindowEndYen": 47800000.0,
           "medianObservedPriceChangePct": 0.0,
-          "priceReductionPropertyCount": 6,
-          "medianRecordedReductionPct": 4.56,
+          "priceReductionPropertyCount": 7,
+          "medianRecordedReductionPct": 4.57,
           "transactionCountAvailable": 303,
           "medianTransactionPriceYen": 32000000.0,
           "medianLandPricePerM2Yen": 238888.89,
           "confidence": "low",
           "limitations": [
-            "期間内の観測カバー率は9.0%（観測期間33日）。十分な長期履歴が蓄積するまでは参考値です"
+            "期間内の観測カバー率は8.8%（観測期間32日）。十分な長期履歴が蓄積するまでは参考値です"
           ]
         }
       },
@@ -247,12 +247,12 @@
         "3m": {
           "periodDays": 90,
           "area": "流山おおたかの森",
-          "activeCanonicalListingCount": 50,
-          "observationCount": 621,
+          "activeCanonicalListingCount": 52,
+          "observationCount": 640,
           "propertiesWithRepeatedPriceObservation": 49,
-          "observationSpanDays": 33,
-          "periodCoveragePct": 36.7,
-          "medianAskingPriceYen": 71800000.0,
+          "observationSpanDays": 32,
+          "periodCoveragePct": 35.6,
+          "medianAskingPriceYen": 69800000.0,
           "medianPriceAtWindowStartYen": 62900000.0,
           "medianPriceAtWindowEndYen": 62800000.0,
           "medianObservedPriceChangePct": 0.0,
@@ -267,12 +267,12 @@
         "12m": {
           "periodDays": 365,
           "area": "流山おおたかの森",
-          "activeCanonicalListingCount": 50,
-          "observationCount": 621,
+          "activeCanonicalListingCount": 52,
+          "observationCount": 640,
           "propertiesWithRepeatedPriceObservation": 49,
-          "observationSpanDays": 33,
-          "periodCoveragePct": 9.0,
-          "medianAskingPriceYen": 71800000.0,
+          "observationSpanDays": 32,
+          "periodCoveragePct": 8.8,
+          "medianAskingPriceYen": 69800000.0,
           "medianPriceAtWindowStartYen": 62900000.0,
           "medianPriceAtWindowEndYen": 62800000.0,
           "medianObservedPriceChangePct": 0.0,
@@ -283,7 +283,7 @@
           "medianLandPricePerM2Yen": 346666.67,
           "confidence": "low",
           "limitations": [
-            "期間内の観測カバー率は9.0%（観測期間33日）。十分な長期履歴が蓄積するまでは参考値です"
+            "期間内の観測カバー率は8.8%（観測期間32日）。十分な長期履歴が蓄積するまでは参考値です"
           ]
         }
       }
