@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-31T01:49:49.367653+00:00",
+  "updatedAt": "2027-01-01T02:12:13.494562+00:00",
   "source": "REINFOLIB_API_KEY 未設定時は取得をスキップ",
   "periods": [
     {
@@ -13331,7 +13331,7 @@
     }
   ],
   "retrievalStatus": {
-    "checkedAt": "2026-12-31T01:49:47.971129+00:00",
+    "checkedAt": "2027-01-01T02:12:10.623205+00:00",
     "source": "国土交通省 不動産情報ライブラリ XIT001",
     "priceClassification": "02",
     "maxQuartersSearched": 8,
@@ -13343,6 +13343,11 @@
         "selectedPeriod": null,
         "recordsSaved": 0,
         "periodsChecked": [
+          {
+            "period": "2026Q4",
+            "status": "no_data",
+            "message": "HTTP 404: no data returned for this city/period"
+          },
           {
             "period": "2026Q3",
             "status": "no_data",
@@ -13362,6 +13367,11 @@
         "selectedPeriod": null,
         "recordsSaved": 0,
         "periodsChecked": [
+          {
+            "period": "2026Q4",
+            "status": "no_data",
+            "message": "HTTP 404: no data returned for this city/period"
+          },
           {
             "period": "2026Q3",
             "status": "no_data",
